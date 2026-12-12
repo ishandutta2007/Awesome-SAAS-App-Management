@@ -42,9 +42,9 @@ The **SaaS Management Platform (SMP)** market is estimated at **$4.2B in 2024** 
 
 ---
 
-## 🏆 Open-Source GitHub Projects (Sorted by Stars ↓)
+## 🏆 Open-Source GitHub Projects (Sorted by GitHub_Stars ↓)
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---------|--------|-------------|
 | **[Keycloak](https://github.com/keycloak/keycloak)** | [![Stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social)](https://github.com/keycloak/keycloak/stargazers) | CNCF incubating IAM server: centralized SaaS SSO, session monitoring, client app inventories, admin audit logs |
 | **[n8n](https://github.com/n8n-io/n8n)** | [![Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social)](https://github.com/n8n-io/n8n/stargazers) | Fair-code workflow automation (400+ SaaS nodes) for onboarding, license reclamation, renewal alerts |
@@ -72,7 +72,7 @@ The **SaaS Management Platform (SMP)** market is estimated at **$4.2B in 2024** 
 
 ### 🔧 Additional Strong Open-Source Options
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---------|--------|-------------|
 | **[iTop](https://github.com/Combodo/iTop)** | [![Stars](https://img.shields.io/github/stars/Combodo/iTop?style=social)](https://github.com/Combodo/iTop/stargazers) | ITIL-compliant CMDB + ITSM: tracks SaaS business services, dependencies, vendor SLAs |
 | **[Ralph](https://github.com/allegro/ralph)** | [![Stars](https://img.shields.io/github/stars/allegro/ralph?style=social)](https://github.com/allegro/ralph/stargazers) | Asset management + DCIM/CMDB with software license tracking, cost-center mapping |
@@ -100,7 +100,7 @@ The **SaaS Management Platform (SMP)** market is estimated at **$4.2B in 2024** 
 
 ## ⚖️ Disclaimer
 
-This list is curated for informational purposes only. Pricing, features, and company metrics change frequently. Always verify with vendors before making purchasing decisions. Inclusion ≠ endorsement. Open-source projects are listed by popularity (GitHub stars) — evaluate security, maintenance, and fit for your use case.
+This list is curated for informational purposes only. Pricing, features, and company metrics change frequently. Always verify with vendors before making purchasing decisions. Inclusion ≠ endorsement. Open-source projects are listed by popularity (GitHub_Stars) — evaluate security, maintenance, and fit for your use case.
 
 ---
 
